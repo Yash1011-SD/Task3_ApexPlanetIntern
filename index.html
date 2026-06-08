@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 | Apex Planet Software | Quiz + API + Responsive</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-rocket"></i>
+                <span>Apex Planet</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#quiz-section">Quiz</a></li>
+                <li><a href="#api-section">Jokes</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Task 3 <span>Advanced Challenge</span></h1>
+            <p>Responsive Design | Interactive Quiz | Live API Data</p>
+        </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <main class="main-container">
+        
+        <!-- Section 1: Interactive Quiz -->
+        <section class="quiz-section" id="quiz-section">
+            <div class="section-card">
+                <div class="section-header">
+                    <i class="fas fa-brain"></i>
+                    <h2>JavaScript Quiz</h2>
+                    <p>Test your knowledge! 5 questions, 10 points each.</p>
+                </div>
+
+                <!-- Quiz Container -->
+                <div id="quizContainer" class="quiz-container">
+                    <!-- Quiz will be injected here via JavaScript -->
+                </div>
+
+                <!-- Quiz Result -->
+                <div id="quizResult" class="quiz-result" style="display: none;">
+                    <div class="result-card">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Quiz Completed!</h3>
+                        <p id="scoreText">Your Score: 0/50</p>
+                        <p id="feedbackText" class="feedback"></p>
+                        <button id="restartQuizBtn" class="restart-btn">
+                            <i class="fas fa-redo-alt"></i> Take Quiz Again
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: API Data - Jokes -->
+        <section class="api-section" id="api-section">
+            <div class="section-card">
+                <div class="section-header">
+                    <i class="fas fa-laugh-squint"></i>
+                    <h2>Random Joke Generator</h2>
+                    <p>Fetching real-time jokes from an API</p>
+                </div>
+
+                <!-- Joke Display Area -->
+                <div class="joke-container">
+                    <div class="joke-icon">
+                        <i class="fas fa-smile-wink"></i>
+                    </div>
+                    <div id="jokeText" class="joke-text">
+                        Click the button below to get a random joke!
+                    </div>
+                    <button id="fetchJokeBtn" class="joke-btn">
+                        <i class="fas fa-sync-alt"></i> Get New Joke
+                    </button>
+                </div>
+
+                <!-- Loading Indicator -->
+                <div id="apiLoading" class="api-loading" style="display: none;">
+                    <i class="fas fa-spinner fa-spin"></i> Fetching joke...
+                </div>
+
+                <!-- Error Message -->
+                <div id="apiError" class="api-error" style="display: none;">
+                    <i class="fas fa-exclamation-triangle"></i> Something went wrong. Please try again!
+                </div>
+
+                <!-- API Info -->
+                <div class="api-info">
+                    <p><i class="fas fa-database"></i> API: Official Joke API | Real-time data</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bonus: Learning Section -->
+    <section class="learning-section">
+        <div class="learning-container">
+            <div class="learning-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Responsive Design</h3>
+                <p>Media queries for mobile, tablet & desktop</p>
+            </div>
+            <div class="learning-card">
+                <i class="fas fa-question-circle"></i>
+                <h3>Interactive Quiz</h3>
+                <p>Dynamic questions with score calculation</p>
+            </div>
+            <div class="learning-card">
+                <i class="fas fa-cloud-sun"></i>
+                <h3>Live API Data</h3>
+                <p>Fetch real-time data from external API</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Apex Planet Software | Internship Task 3</p>
+            <p>Built with <i class="fas fa-heart"></i> HTML, CSS, JavaScript | API Integration | Responsive Design</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
